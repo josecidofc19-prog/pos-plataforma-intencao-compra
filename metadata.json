@@ -1,0 +1,6 @@
+{
+  "name": "PÓS - Intenção de Compra para Lojistas",
+  "description": "Plataforma de intenção de compra para pequenos lojistas: transforme interesse perdido em vendas recuperadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
